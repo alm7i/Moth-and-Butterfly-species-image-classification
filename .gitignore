@@ -221,3 +221,32 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+
+# ==========================================
+# Project-specific exclusions
+# ==========================================
+# Kaggle credentials
+kaggle.json
+
+# Dataset files and directories
+data/
+dataset/
+datasets/
+
+# Model checkpoints and trained weights
+models/
+*.h5
+*.keras
+*.weights
+*.weights.h5
+*.ckpt
+*.pb
+
+#vs code local history
+.history/
+
+# Large archives
+*.zip
+*.7z
+*.rar
